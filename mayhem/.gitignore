@@ -1,0 +1,2 @@
+# build output of mayhem/build.sh (also covered by upstream's `build` pattern)
+/build/

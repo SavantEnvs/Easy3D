@@ -1,0 +1,20 @@
+# name          kind               extension   extra defines
+fuzz_las        KIND_POINT_CLOUD   .las
+fuzz_laz        KIND_POINT_CLOUD   .laz
+fuzz_ply        KIND_PLY_ALL       .ply
+fuzz_bin        KIND_POINT_CLOUD   .bin
+fuzz_xyz        KIND_POINT_CLOUD   .xyz
+fuzz_bxyz       KIND_POINT_CLOUD   .bxyz
+fuzz_vg         KIND_POINT_CLOUD   .vg
+fuzz_bvg        KIND_POINT_CLOUD   .bvg
+fuzz_ptx        KIND_PTX           .ptx
+fuzz_obj        KIND_SURFACE_MESH  .obj
+fuzz_off        KIND_SURFACE_MESH  .off
+fuzz_stl        KIND_SURFACE_MESH  .stl
+fuzz_sm         KIND_SURFACE_MESH  .sm
+fuzz_trilist    KIND_SURFACE_MESH  .trilist    -DFUZZ_SKIP_TRILIST_HANG
+fuzz_geojson    KIND_SURFACE_MESH  .geojson    -DFUZZ_CATCH_JSON
+fuzz_plm        KIND_POLY_MESH     .plm
+fuzz_mesh       KIND_POLY_MESH     .mesh
+fuzz_image      KIND_IMAGE         .png
+fuzz_setting    KIND_SETTING       .json

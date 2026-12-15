@@ -1,0 +1,12 @@
+project: savantenvs/Easy3D
+target: fuzz_las
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_las/testsuite
+cmds:
+  # -malloc_limit_mb=64: LASreaderLAS::open (lasreader_las.cpp:416, :920) allocates from unchecked header fields.
+  # Under libFuzzer's default 2 GB limit those allocations succeed slowly. 64 MB is far above
+  # what an input of fuzzer size needs, so the over-allocation is reported at once.
+  - cmd: /mayhem/fuzz_las -malloc_limit_mb=64
+    libfuzzer: true
+    timeout: 10

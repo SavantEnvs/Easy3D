@@ -1,0 +1,9 @@
+project: savantenvs/Easy3D
+target: fuzz_geojson
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_geojson/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_geojson
+    libfuzzer: true
+    timeout: 10
