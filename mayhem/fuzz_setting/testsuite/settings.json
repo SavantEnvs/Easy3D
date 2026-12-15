@@ -1,0 +1,188 @@
+{
+    "clipping plane": {
+        "clipping_plane_color": [
+            1.0,
+            0.0,
+            0.0,
+            0.2
+        ]
+    },
+    "effect": {
+        "effect_ao_bias": 0.01,
+        "effect_ao_enabled": false,
+        "effect_ao_intensity": 1.0,
+        "effect_ao_radius_ratio": 0.045,
+        "effect_edl_enabled": false,
+        "effect_edl_radius": 2.5,
+        "effect_edl_strength": 1.0,
+        "effect_shadow_darkness": 0.6,
+        "effect_shadow_enabled": false,
+        "effect_shadow_light_distance": 50.0,
+        "effect_shadow_pattern": 2,
+        "effect_shadow_softness": 0.5,
+        "effect_transparency_enabled": false,
+        "effect_transparency_fragments": 8,
+        "effect_transparency_method": 1,
+        "effect_transparency_peels": 4
+    },
+    "global": {
+        "background_color": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+        ],
+        "highlight_color": [
+            1.0,
+            0.0,
+            0.0,
+            1.0
+        ],
+        "light_position": [
+            0.27,
+            0.27,
+            0.92,
+            0.0
+        ],
+        "material_ambient": [
+            0.05,
+            0.05,
+            0.05,
+            1.0
+        ],
+        "material_shininess": 64.0,
+        "material_specular": [
+            0.4,
+            0.4,
+            0.4,
+            1.0
+        ]
+    },
+    "graph": {
+        "graph_edges_color": [
+            1.0,
+            0.67,
+            0.5,
+            1.0
+        ],
+        "graph_edges_imposters": true,
+        "graph_edges_size": 3.0,
+        "graph_edges_visible": true,
+        "graph_vertices_color": [
+            0.8,
+            0.0,
+            0.5,
+            1.0
+        ],
+        "graph_vertices_imposters": true,
+        "graph_vertices_size": 15.0,
+        "graph_vertices_visible": true
+    },
+    "lines drawable": {
+        "lines_drawable_backside_color": [
+            0.8,
+            0.4,
+            0.4,
+            1.0
+        ],
+        "lines_drawable_distinct_backside_color": false,
+        "lines_drawable_screen_space_width": false,
+        "lines_drawable_two_side_lighting": false
+    },
+    "point cloud": {
+        "point_cloud_vertices_color": [
+            0.33,
+            0.67,
+            1.0,
+            1.0
+        ],
+        "point_cloud_vertices_impostors": false,
+        "point_cloud_vertices_size": 3.0,
+        "point_cloud_vertices_visible": true
+    },
+    "points drawable": {
+        "points_drawable_backside_color": [
+            0.8,
+            0.4,
+            0.4,
+            1.0
+        ],
+        "points_drawable_distinct_backside_color": true,
+        "points_drawable_two_side_lighting": true
+    },
+    "polyhedral mesh": {
+        "poly_mesh_edges_color": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+        ],
+        "poly_mesh_edges_imposters": false,
+        "poly_mesh_edges_size": 1.0,
+        "poly_mesh_edges_visible": false,
+        "poly_mesh_faces_color": [
+            1.0,
+            0.8,
+            0.4,
+            1.0
+        ],
+        "poly_mesh_faces_visible": true,
+        "poly_mesh_vertices_color": [
+            0.0,
+            1.0,
+            0.0,
+            1.0
+        ],
+        "poly_mesh_vertices_imposters": true,
+        "poly_mesh_vertices_size": 5.0,
+        "poly_mesh_vertices_visible": false
+    },
+    "surface mesh": {
+        "surface_mesh_borders_color": [
+            1.0,
+            0.0,
+            0.0,
+            1.0
+        ],
+        "surface_mesh_borders_imposters": true,
+        "surface_mesh_borders_size": 2.0,
+        "surface_mesh_borders_visible": false,
+        "surface_mesh_edges_color": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+        ],
+        "surface_mesh_edges_imposters": false,
+        "surface_mesh_edges_size": 1.0,
+        "surface_mesh_edges_visible": false,
+        "surface_mesh_faces_color": [
+            1.0,
+            0.8,
+            0.4,
+            1.0
+        ],
+        "surface_mesh_faces_opacity": 0.6,
+        "surface_mesh_faces_phong_shading": false,
+        "surface_mesh_faces_visible": true,
+        "surface_mesh_vertices_color": [
+            0.0,
+            1.0,
+            0.0,
+            1.0
+        ],
+        "surface_mesh_vertices_imposters": true,
+        "surface_mesh_vertices_size": 5.0,
+        "surface_mesh_vertices_visible": false
+    },
+    "triangles drawable": {
+        "triangles_drawable_backside_color": [
+            0.8,
+            0.4,
+            0.4,
+            1.0
+        ],
+        "triangles_drawable_distinct_backside_color": true,
+        "triangles_drawable_two_side_lighting": true
+    }
+}

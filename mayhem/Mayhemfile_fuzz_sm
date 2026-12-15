@@ -1,0 +1,12 @@
+project: savantenvs/Easy3D
+target: fuzz_sm
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_sm/testsuite
+cmds:
+  # -malloc_limit_mb=16: load_sm resizes the mesh, and each element's connectivity, from unchecked counts in the
+  # file. Under libFuzzer's default 2 GB limit those allocations succeed and are zero-filled, which
+  # dominated exec time. 16 MB is far above what an input of fuzzer size needs.
+  - cmd: /mayhem/fuzz_sm -malloc_limit_mb=16
+    libfuzzer: true
+    timeout: 10

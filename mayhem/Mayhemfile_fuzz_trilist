@@ -1,0 +1,9 @@
+project: savantenvs/Easy3D
+target: fuzz_trilist
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_trilist/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_trilist
+    libfuzzer: true
+    timeout: 10

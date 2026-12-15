@@ -1,0 +1,9 @@
+project: savantenvs/Easy3D
+target: fuzz_bxyz
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_bxyz/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_bxyz
+    libfuzzer: true
+    timeout: 10
